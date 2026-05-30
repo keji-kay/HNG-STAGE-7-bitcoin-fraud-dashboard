@@ -1,0 +1,22 @@
+# Datasets
+*.csv
+*.zip
+elliptic_bitcoin_dataset/
+
+# Python
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# Build scripts
+build_*.py
+check_*.py
+fix_*.py
+patch_*.py
+append_*.py
+verify_*.py
+final_*.py
+
+# Misc
+*.png

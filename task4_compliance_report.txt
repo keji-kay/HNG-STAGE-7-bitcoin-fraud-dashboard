@@ -1,0 +1,58 @@
+
+COMPLIANCE REPORT
+=================
+TO      : Head of Compliance
+FROM    : Blockchain Data Analytics Team
+RE      : Suspicious Bitcoin Transaction Clusters
+DATE    : May 2025
+CLASS   : Confidential - For Submission to CBN and NFIU
+
+EXECUTIVE SUMMARY
+-----------------
+Our team analysed a network of 203,769 Bitcoin transactions using graph-based
+fraud detection methods. We identified 221 transactions exhibiting patterns
+consistent with money laundering activity, including rapid dispersal of funds
+to large numbers of recipients within short time windows.
+
+THREE HIGHEST-RISK NODES
+------------------------
+Node 21456350 (risk score 0.564, time step 42):
+Highest-risk transaction in the network. Licit label but occupies the top
+position in both PageRank and betweenness rankings, controlling a
+disproportionate share of fund flows. Central position in a known laundering
+technique to disguise illicit activity.
+
+Node 72748868 (risk score 0.550, time step 42):
+Second highest-risk node. Co-occurrence with Node 21456350 at the same time
+step suggests coordinated activity rather than coincidence.
+
+Node 2984918 (risk score 0.239, time step 22):
+Most extreme fan-out node - sends to 472 distinct destinations in a single
+time step. Textbook structuring behaviour to avoid monitoring thresholds.
+Warrants immediate escalation.
+
+MOST SUSPICIOUS CLUSTER
+-----------------------
+Time steps 40-42 contain the densest concentration of flagged transactions.
+Nodes 4600600 and 847323 (both unlabelled) send to 76 and 64 destinations
+respectively. Together with Nodes 21456350 and 41342269 they form a
+placement-layering-integration pattern. Two nodes carry no label, making
+them difficult to trace through conventional monitoring.
+
+RECOMMENDATIONS
+---------------
+1. Immediate Transaction Freeze (Owner: Chief Compliance Officer)
+   Node 2984918 and the time step 40-42 cluster should be flagged immediately.
+   Submit wallet addresses to NFIU. File STR within 24 hours per CBN
+   AML/CFT Regulations 2022.
+
+2. Enhanced Monitoring of Unknown Nodes (Owner: Head of Transaction Monitoring)
+   Apply enhanced due diligence to all 38 positionally suspicious unknown nodes
+   and their direct counterparties. Enable real-time alerting for new
+   transactions involving these wallet addresses.
+
+DATA LIMITATION
+---------------
+77% of transactions carry no ground-truth label. Unlabelled nodes are flagged
+on network behaviour alone. Further on-chain investigation including wallet
+address tracing and exchange KYC data is required before enforcement action.
